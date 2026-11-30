@@ -1,0 +1,5 @@
+*.log
+.sass-cache/
+.cache/
+_site/
+.jekyll-cache/
